@@ -1,3 +1,3 @@
 # **Welcome to the asker-master wiki!**
 
-## **Please click on a link to the right to learn about this repo -->**
+This repo is for Team Yoyodyne in CS341 taught by Dr. Crenshaw.
