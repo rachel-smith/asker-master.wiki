@@ -1,0 +1,1 @@
+# Here are the coding standards that will ALWAYS be adhered to when pushing to Git by team Yoyodyne.
