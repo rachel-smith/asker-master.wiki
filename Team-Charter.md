@@ -1,8 +1,18 @@
 ## **Mission**
 
 ## **Values**
+* Honesty and respect of team members. 
+* Quality over quantity.
+* Code that follows ALL coding standards.
+* Communication among team members.
+* Working as a team instead of dividing and conquering.
 
 ## **Operating Strategies**
+* Grades: Team Yoyodyne will strive to earn an A on the project overall.
+* Meetings: All meetings will be scheduled via email using when2meet, which will be filled out within 24 hours of email.
+* Emails and/or Text Messages: All members will respond to emails and/or text messages within 12 hours.
+* Master Branch: Master branch will include only working code that meets all coding specifications as stated in the Coding Standards.
+* Deadlines: All deliverables will be fully functioning and working at least 2 days prior to each deadline.
 
 ## **Roles and Responsibilities**
 
