@@ -1,4 +1,5 @@
 ## **Mission**
+* There's a bar graph for that.
 
 ## **Values**
 * Honesty and respect of team members. 
