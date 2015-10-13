@@ -26,3 +26,11 @@
 ~ **Git-Hub Monitor:** Rachel
 
 ## **Protocols**
+**Github Protocol**
+1. Make sure it works on feature.
+2. at feature branch: 
+	git merge develop
+3. Make sure it works again.
+4. Checkout develop.
+5. merge feature.
+	git merge feature
