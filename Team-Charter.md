@@ -44,6 +44,6 @@
 
 **Intervention Protocol**
 
-Level 1: We will bring up the issue in person at the next meeting everyone attends.
+**Level 1**: team member(s) will bring up the issue(s), in person, at the next meeting everyone attends.
 
-Level 2: If nothing is resolved in the meeting, the issue will be discussed with Dr. Crenshaw
+**Level 2**: If nothing is resolved in the meeting or the issue(s) continues, the issue(s) will be discussed, in person, with Dr. Crenshaw.
