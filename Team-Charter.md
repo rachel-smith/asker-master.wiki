@@ -27,6 +27,7 @@
 
 ## **Protocols**
 **Github Protocol**
+
 1. Make sure it works on feature.
 
 2. at feature branch: 
@@ -42,6 +43,7 @@
 	git merge feature
 
 **Intervention Protocol**
+
 Level 1: We will bring up the issue in person at the next meeting everyone attends.
 
 Level 2: If nothing is resolved in the meeting, the issue will be discussed with Dr. Crenshaw
