@@ -40,3 +40,8 @@
 5. merge feature.
 
 	git merge feature
+
+**Intervention Protocol**
+Level 1: We will bring up the issue in person at the next meeting everyone attends.
+
+Level 2: If nothing is resolved in the meeting, the issue will be discussed with Dr. Crenshaw
