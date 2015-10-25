@@ -30,7 +30,7 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 
 >>Step 1: Two teammates make sure the code works on feature branch.
 
-  Step 2: Merge the feature branch to the develop branch. 
+*Step 2: Merge the feature branch to the develop branch. 
 
   Step 3: Four teammates make sure the code works on the develop branch.
 
