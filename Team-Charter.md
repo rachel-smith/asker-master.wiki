@@ -17,13 +17,13 @@
 
 ## **Roles and Responsibilities**
 
-~ **Time Keeper - Regan Townsend:** Sends out WhenToMeet survey to group to find time to meet as a group and ensures meetings end on time.
+* **Time Keeper - Regan Townsend:** Sends out WhenToMeet survey to group to find time to meet as a group and ensures meetings end on time.
 
-~ **Communicator - Nick Huey:** Sends group emails and text messages regarding the current status of the group project.
+* **Communicator - Nick Huey:** Sends group emails and text messages regarding the current status of the group project.
 
-~ **Facilitator - David Watanabe:** Keeps the group on task during group meetings and leads group discussions.
+* **Facilitator - David Watanabe:** Keeps the group on task during group meetings and leads group discussions.
 
-~ **Git-Hub Monitor - Rachel Smith:** Github expert that is responsible for maintaining a working mater branch and making sure that everyone follows team git protocols.
+* **Git-Hub Monitor - Rachel Smith:** Github expert that is responsible for maintaining a working mater branch and making sure that everyone follows team git protocols.
 
 ## **Protocols**
 **Github Protocol**
