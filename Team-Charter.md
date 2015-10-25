@@ -17,7 +17,7 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 
 ## **Roles and Responsibilities**
 
-* **Time Keeper - Regan Townsend:** Sends out WhenToMeet survey to group to find time to meet as a group and ensures meetings end on time.
+* **Time Keeper - Regan Townsend:** Sends out when2meet survey to group to find time to meet as a group and ensures meetings end on time.
 
 * **Communicator - Nick Huey:** Sends group emails and text messages regarding the current status of the group project.
 
