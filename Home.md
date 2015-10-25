@@ -1,4 +1,4 @@
-![](http://i.imgur.com/6tcjxsj.png)
+.center![](http://i.imgur.com/6tcjxsj.png)
 
 # **Welcome to the asker-master wiki!**
 
