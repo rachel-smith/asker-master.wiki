@@ -28,15 +28,15 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 ## **Protocols**
 **Github Protocol**
 
-    **Step 1:** Two teammates make sure the code works on feature branch.
+    Step 1: Two teammates make sure the code works on feature branch.
 
-    **Step 2:** Merge the feature branch to the develop branch. 
+    Step 2: Merge the feature branch to the develop branch. 
 
-    **Step 3:** Four teammates make sure the code works on the develop branch.
+    Step 3: Four teammates make sure the code works on the develop branch.
 
-    **Step 4:** Merge the develop branch to the master branch.
+    Step 4: Merge the develop branch to the master branch.
 
-    **Step 5:** Four teammates sure the code works on the master branch.
+    Step 5: Four teammates sure the code works on the master branch.
 
 
 **Intervention Protocol**
