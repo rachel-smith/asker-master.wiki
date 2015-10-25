@@ -23,7 +23,7 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 
 * **Facilitator - David Watanabe:** Keeps the group on task during group meetings and leads group discussions.
 
-* **Git-Hub Monitor - Rachel Smith:** Github expert that is responsible for maintaining a working mater branch and making sure that everyone follows team git protocols.
+* **Git-Hub Monitor - Rachel Smith:** Github expert that is responsible for maintaining a working master branch and making sure that everyone follows team git protocols.
 
 ## **Protocols**
 **Github Protocol**
