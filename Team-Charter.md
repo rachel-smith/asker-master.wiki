@@ -9,11 +9,11 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 * Working as a team instead of dividing and conquering.
 
 ## **Operating Strategies**
-* Grades: Team Yoyodyne will strive to earn an A on the project overall.
-* Meetings: All meetings will be scheduled via email using when2meet, which will be filled out within 12 hours of email.
-* Emails, Calls, and Text Messages: All members will respond to emails, calls, and text messages within 12 hours.
-* Master Branch: Master branch will include only working code that meets all coding specifications as stated in the Coding Standards.
-* Deadlines: All deliverables will be fully functioning and working at least 12 hours prior to each deadline.
+* **Grades:** Team Yoyodyne will strive to earn an A on the project overall.
+* **Meetings:** All meetings will be scheduled via email using when2meet, which will be filled out within 12 hours of email.
+* **Emails, Calls, and Text Messages:** All members will respond to emails, calls, and text messages within 12 hours.
+* **Master Branch:** Master branch will include only working code that meets all coding specifications as stated in the Coding Standards.
+* **Deadlines:** All deliverables will be fully functioning and working at least 12 hours prior to each deadline.
 
 ## **Roles and Responsibilities**
 
