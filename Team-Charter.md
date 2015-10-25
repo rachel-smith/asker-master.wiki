@@ -38,7 +38,7 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 
   Step 5: Four teammates sure the code works on the master branch.
 
-___
+###
 
 **Intervention Protocol**
 
