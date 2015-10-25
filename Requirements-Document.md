@@ -42,12 +42,12 @@ For the “Other” categories, we are not examining the individual qualitative 
 **Figure 1.** A visualization of our final website design. This is an accurate representation of the dataset for Computer Science, Math, or Engineering majors.
 
 **1. Group of majors selection.** As indicated by the number (1) label in Figure 1, the user is able to click on different buttons representing groups of majors. Clicking on a button highlights the text of the button to a different color and makes the text italic, indicating that the graph is visualizing data of students from that group of majors. The chart also transitions to show information from only the highlighted group of majors.
+
 **2. Graph column selection.** As indicated by the number (2) in Figure 1, when a particular column in the graph is hovered-over, the box above the column will summarize who students ask for help in a particular category.
+
 **3. Updated title.** As indicated by the number (3) in Figure 1, clicking on a major from the left side updates the title of the graph to be tantamount to the group of majors the user selects.
 
 These features will be implemented according the the following schedule:
 * **Test Session 1 [Nov 5] | Main Layout of Page Implementation.** All buttons, titles, pictures and graphs will be present on our webpage. In addition, all data will be put into an appropriate Google Fusion Table.  
-
 * **Test Session 2 [Dec 1] | Different Major Selection Implementation.** All buttons on left hand side of the graph when clicked on will display the appropriate graph. It will also change the title of the graph accordingly.  
-
 * **Test Session 3 [Dec 10] | Colors and Fonts Change Appropriately.** Buttons on left hand side will change from black to red and become italicized when pressed.  
