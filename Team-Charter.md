@@ -41,6 +41,6 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 
 **Intervention Protocol**
 
-**Level 1**: team member(s) will bring up the issue(s) they have, in person, at the next meeting everyone attends and teammates will make a compromise on what to do about the issue(s).
+**Level 1**: Team member(s) will bring up the issue(s) they have, in person, at the next meeting everyone attends and teammates will make a compromise on what to do about the issue(s).
 
 **Level 2**: If nothing is resolved in the meeting or the issue(s) continues, the issue(s) will be discussed, in person, with Dr. Crenshaw.
