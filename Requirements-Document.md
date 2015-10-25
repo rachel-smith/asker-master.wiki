@@ -34,6 +34,7 @@ The students also have been asked for their major. The options were:
 
 For the purposes of organization and usability, we are omitting the “Missing” categories from our visualization. 
 For the “Other” categories, we are not examining the individual qualitative specifications. Instead, we intend to only visualize this category quantitatively.  
+
 
 **Section 3.  Visualization Requirements**
 
