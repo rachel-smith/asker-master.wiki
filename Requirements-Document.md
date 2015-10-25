@@ -1,14 +1,14 @@
 
-**Top Matter.** 
+### **Top Matter.** 
 
 Team Yoyodyne | Product Name: The Asker Master - College Edition | github.com/rachel-smith/asker-master
 Nick Huey, Rachel Smith, Regan Townsend, David Watanabe
 
-**Section 1.  Introduction** 
+### **Section 1.  Introduction** 
  
 Team Yoyodyne is visualizing who students ask for help when they have a research assignment by major. Our data visualization provides insight on which majors are more likely to use the library as an immediate resource. This information is practical because the library may consider raising awareness of its services within groups of students that seldom ask librarians for help. By helping the librarians, this in turn benefits the students of University of Portland by allowing the librarians to offer help to each major appropriately.
 
-**Section 2. Domain Knowledge** 
+### **Section 2. Domain Knowledge** 
 
 This project utilizes two questions in the aggregate dataset. The first question in the survey that we are focusing on is,  “Who do you ask for help when you have a research assignment?” The results from the survey are recorded in a numerical format: 
 * 0 = Missing
@@ -36,7 +36,7 @@ For the purposes of organization and usability, we are omitting the “Missing�
 For the “Other” categories, we are not examining the individual qualitative specifications. Instead, we intend to only visualize this category quantitatively.  
 
 
-**Section 3.  Visualization Requirements**
+### **Section 3.  Visualization Requirements**
 
 ![](http://i.imgur.com/T6ED0R9.png)
 
