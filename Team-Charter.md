@@ -28,7 +28,7 @@ _Visualize data that will connect Clark Library to the Pilot Community._
 ## **Protocols**
 **Github Protocol**
 
-  Step 1: Two teammates make sure the code works on feature branch.
+>>Step 1: Two teammates make sure the code works on feature branch.
 
   Step 2: Merge the feature branch to the develop branch. 
 
