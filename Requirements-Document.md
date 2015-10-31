@@ -6,11 +6,11 @@ Nick Huey, Rachel Smith, Regan Townsend, David Watanabe
 
 ### **Section 1.  Introduction** 
  
-Team Yoyodyne is visualizing who students ask for help when they have a research assignment by major. Our data visualization provides insight on which majors are more likely to use the library as an immediate resource. This information is practical because the library may consider raising awareness of its services within groups of students that seldom ask librarians for help. By helping the librarians, this in turn benefits the students of University of Portland by allowing the librarians to offer help to each major appropriately.
+Our team, Team Yoyodyne, is asking the question, “who do students ask for help when they have a research assignment?” Furthermore, our team is asking, “how does this answer differ by major?” Our data visualization provides insight on which majors are more likely to use the library as an immediate resource. This information is practical because the library may consider raising awareness of its services within groups of students that seldom ask librarians for help. By helping the librarians, this in turn benefits the students of University of Portland by allowing the librarians to offer help to each major appropriately.
 
 ### **Section 2. Domain Knowledge** 
 
-This project utilizes two questions in the aggregate dataset. The first question in the survey that we are focusing on is,  “Who do you ask for help when you have a research assignment?” The results from the survey are recorded in a numerical format: 
+This project utilizes two questions in the Credo dataset. The first question in the survey that we are focusing on is Q13_ASK,  “Who do you ask for help when you have a research assignment?” The results from the survey are recorded in a numerical format: 
 * 0 = Missing
 * 1 = Your Professor 
 * 2 = Librarian
@@ -19,7 +19,7 @@ This project utilizes two questions in the aggregate dataset. The first question
 * 5 = Family
 * 6 = Other (please specify)
 
-The students also have been asked for their major. The options were: 
+The students also have been asked for their major in question Q3_MAJOR. The options were: 
 * 0 = Missing 
 * 1 = Business 
 * 2 = Humanities or History 
