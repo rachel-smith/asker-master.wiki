@@ -10,7 +10,7 @@ Our team, Team Yoyodyne, is asking the question, “who do students ask for help
 
 ### **Section 2. Domain Knowledge** 
 
-This project utilizes two questions in the Credo dataset. The first question in the survey that we are focusing on is Q13_ASK,  “Who do you ask for help when you have a research assignment?” The results from the survey are recorded in a numerical format: 
+This project utilizes two questions from a survey constructed in 2014 by Credo. The first question in the survey that we are focusing on is Q13_ASK,  “Who do you ask for help when you have a research assignment?” The results from the survey are recorded in a numerical format: 
 * 0 = Missing
 * 1 = Your Professor 
 * 2 = Librarian
