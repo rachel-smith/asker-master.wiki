@@ -29,7 +29,7 @@
 1. Open the Google Chrome Browser
 1. Go to: https://www.google.com/fusiontables/DataSource?docid=1fn29ujEZ0bobQsAqwnpqQ6ufIE46OWGZRr5JOjWR
 
-**Postcondition**:
+**Postcondition**: The Google Fusion Table is accessible. The spreadsheet contains 54 rows and 3 columns for Major, Asked, and Total.
 
 ----
 
