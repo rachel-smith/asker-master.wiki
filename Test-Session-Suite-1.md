@@ -22,7 +22,7 @@
 
 **Purpose**: When successful, this test demonstrates that the data required for the visualization can be accessed publicly by link on a Google Fusion Table.
 
-**Precondition**: Computer has Google Chrome Browser installed and working Internet connection. You might need to be signed off of your UP student email address to have access to the table.
+**Precondition**: Computer has Google Chrome Browser installed and a working Internet connection. You might need to be signed off of your UP student email address to have access to the table.
 
 **Steps**:
 
@@ -35,11 +35,11 @@
 
 **Test Case Number**: YOY-1-01
 
-**Author**:
+**Author**: David Watanabe
 
-**Name**:
+**Name**: "Main Layout of Page Implementation"
 
-**Purpose**:
+**Purpose**: When successful, this test demonstrates that the main layout of the page is implemented, and that the page can be viewed using the Google Chrome Browser.
 
 **Precondition**:
 
