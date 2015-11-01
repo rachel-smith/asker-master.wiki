@@ -22,9 +22,11 @@
 
 **Purpose**: When successful, this test demonstrates that the data required for the visualization can be accessed publicly online on a Google Fusion Table.
 
-**Precondition**:
+**Precondition**: Computer has Google Chrome Browser installed and working Internet connection. You might need to be signed off of your UP student email address to have access to the table.
 
 **Steps**:
+1. Open the Google Chrome Browser
+1. Go to: https://www.google.com/fusiontables/DataSource?docid=1fn29ujEZ0bobQsAqwnpqQ6ufIE46OWGZRr5JOjWR
 
 **Postcondition**:
 
