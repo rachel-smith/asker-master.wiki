@@ -18,7 +18,7 @@
 
 **Author**:
 
-**Name**:
+**Name**: "Got Google Fusion Table?"
 
 **Purpose**:
 
