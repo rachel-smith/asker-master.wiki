@@ -45,8 +45,7 @@
 
 **Steps**:
 
-1.
-1.
+1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 
 **Postcondition**:
 
