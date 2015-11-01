@@ -11,6 +11,7 @@
 1. Go to the github repository: https://github.com/rachel-smith/asker-master
 1. Download the contents of the repository as a zip file. (Button on the bottom right)
 1. Unzip to contents of "asker-master-master.zip" to a chosen location.
+
 For the test suite, the chosen location shall be referred to as ~.
 
 ### Tests
