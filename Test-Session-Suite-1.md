@@ -16,11 +16,11 @@
 
 **Test Case Number**: YOY-1-00
 
-**Author**:
+**Author**: David Watanabe
 
 **Name**: "Got Google Fusion Table?"
 
-**Purpose**:
+**Purpose**: When successful, this test demonstrates that the data required for the visualization can be accessed publicly online on a Google Fusion Table.
 
 **Precondition**:
 
