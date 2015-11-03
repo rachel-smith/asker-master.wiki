@@ -47,6 +47,6 @@ For the “Other” categories, we are not examining the individual qualitative 
 **3. Updated title.** As indicated by the number (3) in Figure 1, clicking on a major from the left side updates the title of the graph to be tantamount to the group of majors the user selects.
 
 These features will be implemented according the the following schedule:
-* **Test Session 1 [Nov 5] | Main Layout of Page Implementation.** All buttons, titles, pictures and graphs will be present on our webpage. In addition, all data will be put into an appropriate Google Fusion Table.  
+* **Test Session 1 [Nov 10] | Main Layout of Page Implementation.** All buttons, titles, pictures and graphs will be present on our webpage. In addition, all data will be put into an appropriate Google Fusion Table.  
 * **Test Session 2 [Dec 1] | Different Major Selection Implementation.** All buttons on left hand side of the graph when clicked on will display the appropriate graph. It will also change the title of the graph accordingly.  
 * **Test Session 3 [Dec 10] | Colors and Fonts Change Appropriately.** Buttons on left hand side will change from black to red and become italicized when pressed.  
