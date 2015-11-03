@@ -39,7 +39,7 @@
 
 **Author**: David Watanabe, Regan Townsend
 
-**Name**: "Main Layout of Page Implementation"
+**Name**: "Implementation of Page Layout"
 
 **Purpose**: When successful, this test demonstrates that the main layout of the page is implemented, and that the page can be viewed using the Google Chrome Browser.
 
