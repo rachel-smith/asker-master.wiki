@@ -28,6 +28,8 @@
 
 1. Open the Google Chrome Browser
 1. Go to: https://www.google.com/fusiontables/DataSource?docid=1fn29ujEZ0bobQsAqwnpqQ6ufIE46OWGZRr5JOjWR
+1. The browser should display:  
+![Google Fusion Table](http://i.imgur.com/NXWG2kA.png)
 
 **Postcondition**: The Google Fusion Table is accessible. The spreadsheet contains 54 rows and 3 columns for Major, Asked, and Total.
 
@@ -46,6 +48,8 @@
 **Steps**:
 
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
+1. The browser should display:  
+![Asker Master](http://i.imgur.com/sJtmJxi.png)
 
 **Postcondition**: The website should be visible on the screen and you should be able to confirm that there are:
 1. unimplemented buttons on the left hand side of the page beside the graph
