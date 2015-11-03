@@ -54,7 +54,7 @@
 **Postcondition**: The website should be visible on the screen and you should be able to confirm that there are:
 1. unimplemented buttons on the left hand side of the page beside the graph
 2. titles of the page and the graph are in there proper place
-3. pictures (e.g. header, YoYoDyne logo) are visible
+3. pictures (e.g. header, Yoyodyne logo) are visible
 4. the graph is visible to the user with its proper labels on the x and y axis
 
 ----
