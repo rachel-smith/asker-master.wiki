@@ -16,16 +16,42 @@
 
 **Test Case Number**: YOY-2-00
 
-**Author**: 
+**Author**: David Watanabe
 
-**Name**: 
+**Name**: "Does the Graph Change?"
 
-**Purpose**: 
+**Purpose**: When successful, this test demonstrates that the graph changes when buttons are pressed.
 
-**Precondition**: 
+**Precondition**: Computer has Google Chrome Browser installed and a working Internet connection.
 
 **Steps**:
 
-**Postcondition**: 
+1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
+1. The browser should display the page with buttons and a graph.
+1. Press the buttons listed under "Select a Major:".
+1. The graph should display data according to the button that was pressed.
+
+**Postcondition**: All buttons on left hand side display the appropriate graph when pressed. The data for each graph should be consistent. Pressing a button for a graph that is already being displayed should not change the graph.
+
+----
+
+**Test Case Number**: YOY-2-01
+
+**Author**: David Watanabe
+
+**Name**: "Does the Graph Header Change?"
+
+**Purpose**: When successful, this test demonstrates that the graph header changes when buttons are pressed.
+
+**Precondition**: Computer has Google Chrome Browser installed and a working Internet connection.
+
+**Steps**:
+
+1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
+1. The browser should display the page with buttons and a graph.
+1. Press the buttons listed under "Select a Major:".
+1. The graph header should change to match the text of the button that was just pressed.
+
+**Postcondition**: All buttons on left hand side display the appropriate graph header when pressed. The header should not change if it already matches the button that was pressed.
 
 ----
