@@ -30,7 +30,7 @@
 1. The browser should display the page with buttons and a graph.
 1. Press the buttons listed under "Select a Major:".
 1. The graph should display data according to the button that was pressed. For example, when the "Comp Sci, Math, or Engineering" button is pressed, the following should appear on the screen:
-![](http://imgur.com/Vs6IdYC)
+![](http://i.imgur.com/u1rQcA0.png)
 
 
 **Postcondition**: All buttons on left hand side display the appropriate graph when pressed. The data for each graph should be consistent. Pressing a button for a graph that is already being displayed should not change the graph.
