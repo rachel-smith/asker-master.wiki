@@ -52,7 +52,7 @@
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. Press the buttons listed under "Select a Major:".
-1. The graph header should change to match the text of the button that was just pressed. For example, when "Humanities or History" is pressed, the text above the graph should say "Humanities or History".
+1. The graph header should change to match the text of the button that was just pressed. For example, when "Humanities or History" is pressed, the text above the graph should display "Humanities or History".
 
 **Postcondition**: All buttons on left hand side display the appropriate graph header when pressed. The header should not change if it already matches the button that was pressed.
 
