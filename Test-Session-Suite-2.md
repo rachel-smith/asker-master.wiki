@@ -29,8 +29,8 @@
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. Press the buttons listed under "Select a Major:".
-1. The graph should display data according to the button that was pressed. For example, when the "Comp Sci, Math, or Engineering" button is pressed, the following should appear on the screen:
-![](http://i.imgur.com/u1rQcA0.png)
+1. The graph should display data according to the button that was pressed. For example, when the "Business" button is pressed, the graph should look like the following:
+![](http://i.imgur.com/YjtOTaA.png)
 
 
 **Postcondition**: All buttons on left hand side display the appropriate graph when pressed. The data for each graph should be consistent. Pressing a button for a graph that is already being displayed should not change the graph.
@@ -52,7 +52,7 @@
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. Press the buttons listed under "Select a Major:".
-1. The graph header should change to match the text of the button that was just pressed.
+1. The graph header should change to match the text of the button that was just pressed. For example, when "Humanities or History" is pressed, the text above the graph should say "Humanities or History".
 
 **Postcondition**: All buttons on left hand side display the appropriate graph header when pressed. The header should not change if it already matches the button that was pressed.
 
