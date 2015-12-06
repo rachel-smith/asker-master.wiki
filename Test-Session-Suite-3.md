@@ -16,13 +16,13 @@
 
 **Test Case Number**: YOY-3-00
 
-**Author**: 
+**Author**: David Watanabe
 
-**Name**: 
+**Name**: "Does the Selected Button Change Style?"
 
-**Purpose**: 
+**Purpose**: When successful, this test demonstrates that the button corresponding to the displayed graph changes style to indicate that it is currently selected.
 
-**Precondition**: 
+**Precondition**: Computer has the Google Chrome Browser installed and a working Internet connection.
 
 **Steps**:
 
