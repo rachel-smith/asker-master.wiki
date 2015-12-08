@@ -29,6 +29,9 @@
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. WITHOUT CLICKING any of the buttons, look at the button corresponding to the initial graph (Computer Science, Math, or Engineering)
+1. It should appear like the following:
+
+![](http://i.imgur.com/HElDvqK.png)
 
 **Postcondition**: 
 On the initial load of the page, the "Computer Science, Math, or Engineering" button has yellow text. The rest of the buttons have white text.
@@ -50,6 +53,9 @@ On the initial load of the page, the "Computer Science, Math, or Engineering" bu
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. Press any of the buttons listed under "Select a Major:".
+1. For example, the buttons should appear like the following after pressing the button labeled "Business":
+
+![](http://i.imgur.com/ikwfzpG.png)
 
 **Postcondition**: 
 The last button pressed should have yellow text. All the other buttons should have white text. Only one button should have yellow text at a time. If the last button pressed was the one that was already selected, then the text should remain yellow.
