@@ -16,7 +16,7 @@
 
 **Test Case Number**: YOY-3-00
 
-**Author**: David Watanabe
+**Author**: David Watanabe and Rachel Smith
 
 **Name**: "Are the Initial States of the Buttons Correct?"
 
@@ -28,7 +28,7 @@
 
 1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
-1. WITHOUT CLICKING any of the buttons, look at the button corresponding to the initial graph (Computer Science, Math, or Engineering)
+1. WITHOUT CLICKING any of the buttons, look at the button corresponding to the initial graph (Comp Science, Math, or Engineering)
 1. It should appear like the following:
 
 ![](http://i.imgur.com/HElDvqK.png)
