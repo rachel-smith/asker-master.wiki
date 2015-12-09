@@ -26,7 +26,7 @@
 
 **Steps**: 
 
-1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
+1. Open the file ~/asker-master/public/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. WITHOUT CLICKING any of the buttons, look at the button corresponding to the initial graph (Comp Sci, Math, or Engineering)
 1. It should appear like the following:
@@ -50,7 +50,7 @@ On the initial load of the page, the "Computer Science, Math, or Engineering" bu
 
 **Steps**:
 
-1. Open the file ~/asker-master/index.html on the Google Chrome Browser.
+1. Open the file ~/asker-master/public/index.html on the Google Chrome Browser.
 1. The browser should display the page with buttons and a graph.
 1. Press any of the buttons listed under "Select a Major:".
 1. For example, the buttons should appear like the following after pressing the button labeled "Business":
