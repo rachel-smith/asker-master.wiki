@@ -55,7 +55,7 @@ On the initial load of the page, the "Computer Science, Math, or Engineering" bu
 1. Press any of the buttons listed under "Select a Major:".
 1. For example, the buttons should appear like the following after pressing the button labeled "Business":
 
-![](http://i.imgur.com/ikwfzpG.png)
+![](http://imgur.com/YU5nW4T)
 
 **Postcondition**: 
 The last button pressed should have yellow text. All the other buttons should have white text. Only one button should have yellow text at a time. If the last button pressed was the one that was already selected, then the text should remain yellow.
